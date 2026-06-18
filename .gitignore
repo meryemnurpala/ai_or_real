@@ -1,0 +1,28 @@
+# Veri seti (çok büyük, git'e dahil edilmez)
+final_dataset/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Sanal ortam
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test görselleri
+test.jpg
+*.log
